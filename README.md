@@ -1,9 +1,3 @@
-<div align="center">
-
-<a href="https://github.com/rtynbirf/POLYMATH-ATLAS-GESTALT-CANON"><img src="banner.png" width="100%" alt="POLYMATH-ATLAS-GESTALT-CANON — штандарт мастерской в каноне ORNAMENTAL MYTHO-REALISM"></a>
-
-</div>
-
 <!--ФОРЖ:МУЗА:НАЧАЛО-->
 <div align="center">
   <img src="https://cdn.jsdelivr.net/gh/rtynbirf/POLYMATH-ATLAS-GESTALT-CANON@main/repo-muse.svg" width="100%" alt="Муза POLYMATH-ATLAS-GESTALT-CANON: мастерская КАНОН ПРОПОРЦИЙ, кузня ПОЛИМАТ, раунд 12 · REVE=РЕВО" />
@@ -19,8 +13,20 @@
 
 | ФАЙЛОВ | ПАПОК | КОММИТОВ | ОБНОВЛЕНО | РЕЛИЗОВ |
 |---:|---:|---:|---|---:|
-| 375 | 25 | 58 | 2026-11-28 | 1 |
+| 380 | 28 | 72 | 2026-11-30 | 1 |
 <!--ФОРЖ:ПАСПОРТ:КОНЕЦ-->
+
+# POLYMATH-ATLAS-GESTALT-CANON
+
+<div align="center">
+
+<a href="https://github.com/rtynbirf/POLYMATH-ATLAS-GESTALT-CANON"><img src="banner.png" width="100%" alt="POLYMATH-ATLAS-GESTALT-CANON — штандарт мастерской в каноне ORNAMENTAL MYTHO-REALISM"></a>
+
+</div>
+
+
+
+
 
 # POLYMATH-ATLAS-GESTALT-CANON
 
