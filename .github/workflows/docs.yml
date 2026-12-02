@@ -22,7 +22,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
 
       - name: Toolchain и сборка дома (lean-action)
-        uses: leanprover/lean-action@v1
+        uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee # был v1 — канон М-28
         with:
           build: true
           test: false
@@ -30,7 +30,7 @@ jobs:
           use-mathlib-cache: auto
 
       - name: Сборка и публикация документации (doc-gen4)
-        uses: leanprover-community/docgen-action@main
+        uses: leanprover-community/docgen-action@dacc1acc2a3f532cc577266979ba9c36c7593f7c # был main — канон М-28
         with:
           lake-package-directory: .
           # docs/ дома — не Jekyll-сайт (нет Gemfile): build-page=true по умолчанию
