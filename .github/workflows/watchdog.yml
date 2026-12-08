@@ -2,7 +2,7 @@ name: СТОРОЖ-СВЕЖЕСТЬ
 
 on:
   schedule:
-    - cron: "45 5 * * *" * * 1" # понедельники, 06:00 UTC
+    - cron: "45 5 * * 1"   # понедельники, 06:00 UTC
   workflow_dispatch:
 
 permissions:
