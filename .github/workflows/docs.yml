@@ -18,6 +18,9 @@ jobs:
   docs:
     name: API-документация → GitHub Pages
     runs-on: ubuntu-latest
+    # фикс «Missing environment» (run 49565963608, status 400): деплой Pages требует environment
+    environment:
+      name: github-pages
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
 
